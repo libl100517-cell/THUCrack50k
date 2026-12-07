@@ -1,0 +1,6 @@
+Category,Definition,Units
+Independent,Separately acquired and annotated,48
+Covered,Entirely contained in another release,6
+Overlapping,Partly shared across related releases,5
+Incremental,Supplement to a composite release,5
+Composite,Combination of existing datasets,8
